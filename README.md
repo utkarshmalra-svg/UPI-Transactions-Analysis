@@ -66,7 +66,7 @@ The dashboard helps identify transaction patterns, evaluate payment success and 
 
 | File | Description |
 |:---|:---|
-| [Power BI Dashboard](Dashboard/UPI_Transactions_Dashboard.pbix) | Interactive Power BI report |
+| [Power BI Dashboard](UPI_Transactions_Dashboard.pbix) | Interactive Power BI report |
 | [Overview Dashboard](Screenshots/Overview.webp) | Overview page screenshot |
 | [Financial Insights](Screenshots/Financial_Insights.webp) | Financial insights screenshot |
 | [Dataset](Dataset/UPI_Transactions.csv) | Source dataset (if included) |
@@ -75,7 +75,7 @@ The dashboard helps identify transaction patterns, evaluate payment success and 
 
 Click below to access the Power BI project file:
 
-**[Download UPI Transactions Dashboard (.pbix)](Dashboard/UPI_Transactions_Dashboard.pbix)**
+**[Download UPI Transactions Dashboard (.pbix)](UPI_Transactions_Dashboard.pbix)**
 
 *Note: Download the PBIX file and open it using Microsoft Power BI Desktop.*
 
