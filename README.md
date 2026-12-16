@@ -10,11 +10,11 @@ The dashboard helps identify transaction patterns, evaluate payment success and 
 
 ### 1. Overview Dashboard
 
-![UPI Transactions Overview](Overview.png.PNG)
+![UPI Transactions Overview](Overview.png)
 
 ### 2. Financial Insights Dashboard
 
-![UPI Financial Insights](Financial_Insights.png.PNG)
+![UPI Financial Insights](Financial_Insights.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 
