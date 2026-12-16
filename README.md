@@ -62,14 +62,6 @@ The dashboard helps identify transaction patterns, evaluate payment success and 
 | DAX | Calculations and measures (if used) |
 | Data Visualization | Business insights and reporting |
 
-## 📂 Project Files
-
-| File | Description |
-|:---|:---|
-| [Power BI Dashboard](UPI_Transactions_Dashboard.pbix) | Interactive Power BI report |
-| [Overview Dashboard](Screenshots/Overview.webp) | Overview page screenshot |
-| [Financial Insights](Screenshots/Financial_Insights.webp) | Financial insights screenshot |
-| [Dataset](Dataset/UPI_Transactions.csv) | Source dataset (if included) |
 
 ## 📥 Download Power BI Dashboard
 
@@ -81,7 +73,7 @@ Click below to access the Power BI project file:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Utkarsh Singh Malra**
 
 Data Analytics | Power BI | Financial Analysis
 
